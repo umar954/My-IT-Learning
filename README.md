@@ -18,3 +18,13 @@ Cloud Computing, and Cybersecurity.
 - [x] Create my first repository
 - [ ] Learn Git commands
 - [ ] Upload my first project
+## My GitHub Training
+
+### Lesson 1
+- Created my first repository.
+- Learned how to edit README files.
+
+### Lesson 2
+- Learned about Git.
+- Learned about commits.
+- Learned about version control.
