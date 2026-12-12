@@ -1,30 +1,9 @@
-# My IT Learning Journey
+## Lesson 3: Working with Branches
 
-Hello! My name is Yakubu Umar.
+Today I learned how to:
 
-I am learning GitHub, Networking,
-Cloud Computing, and Cybersecurity.
+- Create a new branch.
+- Make changes in a separate branch.
+- Understand how branches work.
 
-## My Learning Goals
-
-1. Master Git and GitHub
-2. Learn Networking
-3. Understand Cloud Computing
-4. Develop Cybersecurity Skills
-
-## Progress
-
-- [x] Create my GitHub account
-- [x] Create my first repository
-- [ ] Learn Git commands
-- [ ] Upload my first project
-## My GitHub Training
-
-### Lesson 1
-- Created my first repository.
-- Learned how to edit README files.
-
-### Lesson 2
-- Learned about Git.
-- Learned about commits.
-- Learned about version control.
+My goal is to become confident using GitHub.
